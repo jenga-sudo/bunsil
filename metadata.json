@@ -1,0 +1,6 @@
+{
+  "name": "분실물 관리 및 보관 기한 판정기",
+  "description": "Firebase Firestore 기반 분실물 등록·목록 관리 및 보관 기한 경과일 판정 단일 HTML 웹 애플리케이션",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
